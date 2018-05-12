@@ -1,5 +1,5 @@
 Use [MSYS2](http://www.msys2.org) required [libuv](https://github.com/libuv/libuv) build and cmake.   
-* You can use prebuilt dependencies for your builds <https://github.com/UlordChain/ulordrig/releases>.
+* You can use prebuilt dependencies for your builds <https://github.com/UlordChain/ulordrig-deps/releases>.
 * If you just want change file icon or description don't need to compile, you can use tools like [Resource Hacker](http://www.angusj.com/resourcehacker/).
 
 ### MSYS2 64 bit
