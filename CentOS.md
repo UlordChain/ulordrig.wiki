@@ -2,11 +2,13 @@
 `yum install git gcc gcc-c++ make cmake  libmicrohttpd-devel autoconf automake libtool libstdc++-static openssl-devel`    
 
 ### install [libuv](https://github.com/libuv/libuv)
+```
 git clone https://github.com/libuv/libuv.git    
 ./autogen.sh    
 ./configure    
 make     
 make install    
+```
 
 ### install ulordrig
 ```
