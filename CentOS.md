@@ -1,4 +1,4 @@
-### install dependencies
+### dependencies
 `yum install git gcc gcc-c++ make cmake  libmicrohttpd-devel autoconf automake libtool libstdc++-static libuv-static`    
 
 
