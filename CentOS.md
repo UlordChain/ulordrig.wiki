@@ -1,5 +1,5 @@
 ### install dependencies
-`yum install git gcc gcc-g++ libmicrohttpd-devel autoconf automake libtool libstdc++-static`
+`yum install git gcc gcc-c++ libmicrohttpd-devel autoconf automake libtool libstdc++-static`
 
 ### install [libuv](https://github.com/libuv/libuv)
 ```
