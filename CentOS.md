@@ -1,11 +1,17 @@
 ### dependencies
-`yum install git gcc gcc-c++ make cmake  libmicrohttpd-devel autoconf automake libtool libstdc++-static libuv-static openssl-devel`    
+`yum install git gcc gcc-c++ make cmake  libmicrohttpd-devel autoconf automake libtool libstdc++-static openssl-devel`    
 
+### install [libuv](https://github.com/libuv/libuv)
+git clone https://github.com/libuv/libuv.git    
+./autogen.sh    
+./configure    
+make     
+make install    
 
 ### install ulordrig
 ```
 git clone https://github.com/UlordChain/ulordrig.git
 mkdir build && cd build
-cmake .. -DUV_LIBRARY=/usr/lib64/libuv.a
+cmake .. 
 make
 ```
