@@ -1,7 +1,7 @@
-CentOS 7
+## CentOS 7
 ### dependencies
-`yum update`   
-`yum install git gcc gcc-c++ make cmake libmicrohttpd-devel autoconf automake libtool libstdc++-static openssl-devel libcurl`
+`sudo yum update`   
+`sudo yum install git gcc gcc-c++ make cmake libmicrohttpd-devel autoconf automake libtool libstdc++-static openssl-devel libcurl`
 
 
 ### install [libuv](https://github.com/libuv/libuv)
