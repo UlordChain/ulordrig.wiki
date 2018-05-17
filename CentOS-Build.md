@@ -20,3 +20,9 @@ mkdir build && cd build
 cmake .. 
 make
 ```
+
+### [usage](https://github.com/UlordChain/ulordrig#usage)
+
+### Additional CMake options    
+* `-DWITH_LIBCPUID=OFF` Disable libcpuid. Auto configuration of CPU after this will be very limited.    
+* `-DWITH_HTTPD=OFF` Build without built in http server and API.
