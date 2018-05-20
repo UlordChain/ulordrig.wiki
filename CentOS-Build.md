@@ -25,4 +25,4 @@ make
 
 ### Additional CMake options    
 * `-DWITH_LIBCPUID=OFF` Disable libcpuid. Auto configuration of CPU after this will be very limited.    
-* `-DWITH_HTTPD=OFF` Build without built in http server and API.
+* `-DWITH_HTTPD=ON` Build with built in http server and API.
