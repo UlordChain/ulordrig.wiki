@@ -10,7 +10,7 @@ git clone https://github.com/libuv/libuv.git
 ./autogen.sh    
 ./configure    
 make     
-make install    
+sudo make install    
 ```
 
 ### install ulordrig
