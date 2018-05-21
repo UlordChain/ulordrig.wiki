@@ -6,7 +6,8 @@
 
 ### install [libuv](https://github.com/libuv/libuv)
 ```
-git clone https://github.com/libuv/libuv.git    
+git clone https://github.com/libuv/libuv.git 
+cd libuv
 ./autogen.sh    
 ./configure    
 make     
@@ -16,6 +17,7 @@ sudo make install
 ### install ulordrig
 ```
 git clone https://github.com/UlordChain/ulordrig.git
+cd ulordrig
 mkdir build && cd build
 cmake .. 
 make
