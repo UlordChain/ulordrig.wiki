@@ -13,8 +13,7 @@ pacman -S mingw-w64-x86_64-cmake
 pacman -S mingw-w64-x86_64-pkg-config
 ```     
 ### CMake build:   
-```    
-mkdir build   
+```       
 git clone https://github.com/UlordChain/ulordrig.git   
 cd ulordrig 
 mkdir build && cd build    
