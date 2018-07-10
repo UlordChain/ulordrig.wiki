@@ -16,7 +16,7 @@ pacman -S mingw-w64-x86_64-pkg-config
 ```    
 mkdir build   
 cd build    
-cmake .. -G "Unix Makefiles" -DULORDRIG_DEPS=c:/ulordrig-deps/gcc/x86    
+cmake .. -G "MinGW Makefiles" -DULORDRIG_DEPS=c:/ulordrig-deps/gcc/x64    
 make    
 ```
 ### Additional CMake options    
