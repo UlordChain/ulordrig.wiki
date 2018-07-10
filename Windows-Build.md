@@ -15,7 +15,9 @@ pacman -S mingw-w64-x86_64-pkg-config
 ### CMake build:   
 ```    
 mkdir build   
-cd build    
+git clone https://github.com/UlordChain/ulordrig.git   
+cd ulordrig 
+mkdir build && cd build    
 cmake .. -G "MinGW Makefiles" -DULORDRIG_DEPS=c:/ulordrig-deps/gcc/x64    
 make    
 ```
